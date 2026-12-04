@@ -1,0 +1,36 @@
+{
+  "..\\..\\..\\node_modules\\@supabase\\auth-js\\dist\\module\\lib\\helpers.js -> @supabase/node-fetch": {
+    "id": 5068,
+    "files": []
+  },
+  "..\\..\\..\\node_modules\\@supabase\\functions-js\\dist\\module\\helper.js -> @supabase/node-fetch": {
+    "id": 5068,
+    "files": []
+  },
+  "..\\..\\..\\node_modules\\@supabase\\realtime-js\\dist\\module\\RealtimeClient.js -> @supabase/node-fetch": {
+    "id": 5068,
+    "files": []
+  },
+  "..\\..\\..\\node_modules\\@supabase\\realtime-js\\dist\\module\\RealtimeClient.js -> ws": {
+    "id": 7800,
+    "files": [
+      "static/chunks/7800.464af7c79f27c23d.js"
+    ]
+  },
+  "..\\..\\..\\node_modules\\@supabase\\storage-js\\dist\\module\\lib\\helpers.js -> @supabase/node-fetch": {
+    "id": 5068,
+    "files": []
+  },
+  "..\\..\\..\\node_modules\\next\\dist\\client\\index.js -> ../pages/_app": {
+    "id": 7655,
+    "files": [
+      "static/chunks/7655.d224f7e17f3dd2ff.js"
+    ]
+  },
+  "..\\..\\..\\node_modules\\next\\dist\\client\\index.js -> ../pages/_error": {
+    "id": 3826,
+    "files": [
+      "static/chunks/3826.0898489250f4d54b.js"
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  --paper: #d5d1c6;
+  --surface: #dedad0;
+  --ink: #1c1b18;
+  --muted: #4e4d47;
+  --line: #bcb7aa;
+  --line-strong: #979184;
+  --accent-pro: #1a4733;
+  --accent-con: #6e2626;
+}
+
+html.dark {
+  --paper: #111110;
+  --surface: #181816;
+  --ink: #eeeeec;
+  --muted: #93928c;
+  --line: #282825;
+  --line-strong: #3e3e39;
+  --accent-pro: #5fb88a;
+  --accent-con: #d97878;
+}
+
+html,
+body {
+  background-color: var(--paper);
+  color: var(--ink);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.font-serif-display {
+  font-family: var(--font-serif), Georgia, "Times New Roman", serif;
+}
+
+.font-mono-tabular {
+  font-family: var(--font-mono), ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-variant-numeric: tabular-nums;
+}

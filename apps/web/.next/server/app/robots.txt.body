@@ -1,0 +1,16 @@
+User-Agent: *
+Allow: /
+Allow: /archive
+Allow: /jury
+Allow: /leaderboard
+Allow: /about
+Allow: /rules
+Allow: /legal/
+Disallow: /admin/
+Disallow: /api/
+Disallow: /auth/
+Disallow: /debate/
+Disallow: /invite/
+Disallow: /onboarding
+
+Sitemap: https://elenchum.com/sitemap.xml

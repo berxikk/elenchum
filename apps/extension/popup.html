@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <title>elenchum</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <span class="logo">elenchum</span>
+      <span id="statusPill" class="pill idle">Hazır</span>
+    </header>
+    <p id="statusDesc" class="desc">Aktif oturum yok.</p>
+    <div id="lockDetails" class="details hidden">
+      <div class="row">
+        <span>Kalan</span>
+        <strong id="popupTimer">--:--</strong>
+      </div>
+      <div class="row">
+        <span>Engelli</span>
+        <strong id="ruleCount">0</strong>
+      </div>
+      <div class="row">
+        <span>Deneme</span>
+        <strong id="blockedCount">0</strong>
+      </div>
+    </div>
+    <a id="openApp" class="btn" href="https://elenchum.com/lobby" target="_blank">
+      Lobi
+    </a>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>
